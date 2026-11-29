@@ -128,6 +128,7 @@ docker run -d -p 5000:5000 aiursoft/howtocookviewer
 
 ### 荤菜
 
+- [泡椒十六脆](dishes/meat_dish/泡椒十六脆.md)
 - [电饭锅莫氏鸡煲](dishes/meat_dish/电饭锅莫氏鸡煲.md)
 - [低脂版啤酒鸭](dishes/meat_dish/低脂版啤酒鸭.md)
 - [椒麻鸡翅](dishes/meat_dish/椒麻鸡翅.md)
@@ -310,6 +311,7 @@ docker run -d -p 5000:5000 aiursoft/howtocookviewer
 
 ### 主食
 
+- [电饭锅焖面](dishes/staple/电饭锅焖面.md)
 - [清汤面](dishes/staple/清汤面.md)
 - [冬去春来焖饭](dishes/staple/冬去春来焖饭.md)
 - [奶香菌菇鸡肉饭](dishes/staple/奶香菌菇鸡肉饭.md)
@@ -457,6 +459,7 @@ docker run -d -p 5000:5000 aiursoft/howtocookviewer
 
 ### 甜品
 
+- [微波炉抹茶杯子蛋糕](dishes/dessert/微波炉抹茶杯子蛋糕.md)
 - [奥利奥冰淇淋](dishes/dessert/奥利奥冰淇淋/奥利奥冰淇淋.md)
 - [草莓冰淇淋](dishes/dessert/草莓冰淇淋/草莓冰淇淋.md)
 - [反沙芋头](dishes/dessert/反沙芋头/反沙芋头.md)
@@ -476,12 +479,6 @@ docker run -d -p 5000:5000 aiursoft/howtocookviewer
 - [英式司康](dishes/dessert/英式司康/英式司康.md)
 - [芋泥雪媚娘](dishes/dessert/芋泥雪媚娘/芋泥雪媚娘.md)
 - [炸鲜奶](dishes/dessert/炸鲜奶/炸鲜奶.md)
-
-### 待分类
-
-- [泡椒十六脆](dishes/pending/泡椒十六脆.md)
-- [人真的不能太聪明](dishes/pending/人真的不能太聪明.md)
-- [不用开火没有油烟，做法简单又好吃](dishes/pending/不用开火没有油烟，做法简单又好吃.md)
 
 ## 进阶知识学习
 

@@ -42,7 +42,6 @@ const categories = {
     title: '酱料和其它材料',
     readme: '',
   },
-  pending: { title: '待分类', readme: '' },
   dessert: {
     title: '甜品',
     readme: '',
