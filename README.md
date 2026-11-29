@@ -57,6 +57,9 @@ docker run -d -p 5000:5000 aiursoft/howtocookviewer
 
 ### 素菜
 
+- [西兰花拌绣球菌](dishes/vegetable_dish/西兰花拌绣球菌.md)
+- [干焗丝瓜](dishes/vegetable_dish/干焗丝瓜.md)
+- [空气炸锅黄油烤小土豆](dishes/vegetable_dish/空气炸锅黄油烤小土豆.md)
 - [拔丝土豆](dishes/vegetable_dish/拔丝土豆/拔丝土豆.md)
 - [白灼菜心](dishes/vegetable_dish/白灼菜心/白灼菜心.md)
 - [包菜炒鸡蛋粉丝](dishes/vegetable_dish/包菜炒鸡蛋粉丝/包菜炒鸡蛋粉丝.md)
@@ -125,6 +128,13 @@ docker run -d -p 5000:5000 aiursoft/howtocookviewer
 
 ### 荤菜
 
+- [电饭锅莫氏鸡煲](dishes/meat_dish/电饭锅莫氏鸡煲.md)
+- [低脂版啤酒鸭](dishes/meat_dish/低脂版啤酒鸭.md)
+- [椒麻鸡翅](dishes/meat_dish/椒麻鸡翅.md)
+- [水腌脆皮鸡腿](dishes/meat_dish/水腌脆皮鸡腿.md)
+- [盐葱猪排](dishes/meat_dish/盐葱猪排.md)
+- [爆汁鸡胸肉小吃](dishes/meat_dish/爆汁鸡胸肉小吃.md)
+- [电饭煲卤鸡腿](dishes/meat_dish/电饭煲卤鸡腿.md)
 - [三杯年糕鸡](dishes/meat_dish/三杯年糕鸡.md)
 - [奥尔良风味烤鸡腿](dishes/meat_dish/奥尔良风味烤鸡腿/奥尔良风味烤鸡腿.md)
 - [澳门湿版免治牛肉饭](dishes/meat_dish/澳门湿版免治牛肉饭/澳门湿版免治牛肉饭.md)
@@ -240,6 +250,7 @@ docker run -d -p 5000:5000 aiursoft/howtocookviewer
 
 ### 水产
 
+- [脆脆芥末虾球](dishes/aquatic/脆脆芥末虾球.md)
 - [白灼虾](dishes/aquatic/白灼虾/白灼虾.md)
 - [鳊鱼炖豆腐](dishes/aquatic/鳊鱼炖豆腐/鳊鱼炖豆腐.md)
 - [蛏抱蛋](dishes/aquatic/蛏抱蛋/蛏抱蛋.md)
@@ -299,6 +310,12 @@ docker run -d -p 5000:5000 aiursoft/howtocookviewer
 
 ### 主食
 
+- [清汤面](dishes/staple/清汤面.md)
+- [冬去春来焖饭](dishes/staple/冬去春来焖饭.md)
+- [奶香菌菇鸡肉饭](dishes/staple/奶香菌菇鸡肉饭.md)
+- [吊龙肉炒拉条子](dishes/staple/吊龙肉炒拉条子.md)
+- [一锅菌菇焖饭](dishes/staple/一锅菌菇焖饭.md)
+- [三鲜茼蒿盐水鸡腿饭](dishes/staple/三鲜茼蒿盐水鸡腿饭.md)
 - [炒方便面](dishes/staple/炒方便面/炒方便面.md)
 - [炒河粉](dishes/staple/炒河粉.md)
 - [炒凉粉](dishes/staple/炒凉粉/炒凉粉.md)
@@ -459,6 +476,12 @@ docker run -d -p 5000:5000 aiursoft/howtocookviewer
 - [英式司康](dishes/dessert/英式司康/英式司康.md)
 - [芋泥雪媚娘](dishes/dessert/芋泥雪媚娘/芋泥雪媚娘.md)
 - [炸鲜奶](dishes/dessert/炸鲜奶/炸鲜奶.md)
+
+### 待分类
+
+- [泡椒十六脆](dishes/pending/泡椒十六脆.md)
+- [人真的不能太聪明](dishes/pending/人真的不能太聪明.md)
+- [不用开火没有油烟，做法简单又好吃](dishes/pending/不用开火没有油烟，做法简单又好吃.md)
 
 ## 进阶知识学习
 
