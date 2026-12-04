@@ -128,6 +128,8 @@ docker run -d -p 5000:5000 aiursoft/howtocookviewer
 
 ### 荤菜
 
+- [芥末海陆双拼](dishes/meat_dish/芥末海陆双拼.md)
+- [贵州番茄鸡](dishes/meat_dish/贵州番茄鸡.md)
 - [胡椒焗鸡](dishes/meat_dish/胡椒焗鸡.md)
 - [泡椒十六脆](dishes/meat_dish/泡椒十六脆.md)
 - [电饭锅莫氏鸡煲](dishes/meat_dish/电饭锅莫氏鸡煲.md)
@@ -312,6 +314,7 @@ docker run -d -p 5000:5000 aiursoft/howtocookviewer
 
 ### 主食
 
+- [菌菇扇贝焖饭](dishes/staple/菌菇扇贝焖饭.md)
 - [电饭锅焖面](dishes/staple/电饭锅焖面.md)
 - [清汤面](dishes/staple/清汤面.md)
 - [冬去春来焖饭](dishes/staple/冬去春来焖饭.md)
@@ -394,6 +397,7 @@ docker run -d -p 5000:5000 aiursoft/howtocookviewer
 
 ### 汤与粥
 
+- [麻油鸡汤](dishes/soup/麻油鸡汤.md)
 - [昂刺鱼豆腐汤](dishes/soup/昂刺鱼豆腐汤/昂刺鱼豆腐汤.md)
 - [白萝卜丝清汤](dishes/soup/白萝卜丝清汤.md)
 - [陈皮排骨汤](dishes/soup/陈皮排骨汤/陈皮排骨汤.md)
