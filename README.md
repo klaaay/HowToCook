@@ -398,6 +398,7 @@ docker run -d -p 5000:5000 aiursoft/howtocookviewer
 
 ### 汤与粥
 
+- [豆腐三鲜汤](dishes/soup/豆腐三鲜汤.md)
 - [麻油鸡汤](dishes/soup/麻油鸡汤.md)
 - [昂刺鱼豆腐汤](dishes/soup/昂刺鱼豆腐汤/昂刺鱼豆腐汤.md)
 - [白萝卜丝清汤](dishes/soup/白萝卜丝清汤.md)
