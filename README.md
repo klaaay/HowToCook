@@ -255,6 +255,7 @@ docker run -d -p 5000:5000 aiursoft/howtocookviewer
 
 ### 水产
 
+- [黄鱼烧年糕](dishes/aquatic/黄鱼烧年糕.md)
 - [脆脆芥末虾球](dishes/aquatic/脆脆芥末虾球.md)
 - [白灼虾](dishes/aquatic/白灼虾/白灼虾.md)
 - [鳊鱼炖豆腐](dishes/aquatic/鳊鱼炖豆腐/鳊鱼炖豆腐.md)
