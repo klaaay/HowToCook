@@ -128,6 +128,8 @@ docker run -d -p 5000:5000 aiursoft/howtocookviewer
 
 ### 荤菜
 
+- [无水胡椒鸡](dishes/meat_dish/无水胡椒鸡.md)
+
 - [南瓜糯米蒸排骨](dishes/meat_dish/南瓜糯米蒸排骨.md)
 - [芥末海陆双拼](dishes/meat_dish/芥末海陆双拼.md)
 - [贵州番茄鸡](dishes/meat_dish/贵州番茄鸡.md)
